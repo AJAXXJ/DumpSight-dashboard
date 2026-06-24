@@ -47,10 +47,10 @@
     "ant-design-vue": "catalog:",
     "dagre": "^0.8.5",
     "dayjs": "catalog:",
-    "md-editor-v3": "^6.4.2",
+    "md-editor-v3": "^6.5.3",
     "pinia": "catalog:",
     "vis-data": "^8.0.3",
-    "vis-timeline": "^8.5.0",
+    "vis-timeline": "^8.5.1",
     "vue": "catalog:",
     "vue-router": "catalog:"
   },
